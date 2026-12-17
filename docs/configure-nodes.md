@@ -12,7 +12,7 @@ In this section, we will demonstrate how to configure a three node cluster:
 1. Stop the Percona XtraDB Cluster server. After the installation completes the server is not started. You need this step if you have started the server manually.
 
     ```shell
-    sudo service mysql stop
+    sudo systemctl stop mysql
     ```
 
 2. Generate the SSL certificates on the first node. Ensure that all nodes use 
