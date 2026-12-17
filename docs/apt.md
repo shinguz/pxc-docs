@@ -61,7 +61,7 @@ The following steps install from the APT repository.
 4. Install the package with `dpkg`:
 
     ```shell
-    sudo dpkg -i percona-release_latest.generic_all.deb
+    sudo apt install ./percona-release_latest.generic_all.deb
     ```
 
     
