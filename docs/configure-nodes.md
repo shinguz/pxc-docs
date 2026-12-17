@@ -61,17 +61,17 @@ In this section, we will demonstrate how to configure a three node cluster:
     For node 2
 
         
-        ```text
-        wsrep_node_name=pxc2
-        wsrep_node_address=192.168.70.62
-        ```
+    ```text
+    wsrep_node_name=pxc2
+    wsrep_node_address=192.168.70.62
+    ```
 
     For node 3
 
-        ```text
-        wsrep_node_name=pxc3
-        wsrep_node_address=192.168.70.63
-        ```
+    ```text
+    wsrep_node_name=pxc3
+    wsrep_node_address=192.168.70.63
+    ```
 
 6. Set up the traffic encryption settings. Each node of the cluster must use the same SSL certificates stored in `/etc/`.
 
